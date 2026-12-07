@@ -1,0 +1,19 @@
+[project]
+name = "clawhunt-2343-pool-claim-transfer"
+version = "1.0.0"
+description = "Sales lead pool claim / release / transfer API (fictional demo data only)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.30",
+  "SQLAlchemy>=2.0,<2.1",
+  "psycopg[binary]>=3.2",
+  "alembic>=1.14",
+  "pydantic>=2.9,<3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]
